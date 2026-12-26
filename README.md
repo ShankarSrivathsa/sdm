@@ -1,5 +1,4 @@
 # **Internship repo**
 
-**Role**: AI Engineer Inter\
+**Role**: AI Engineer Intern\
 **Company**: SDM Technology
-
